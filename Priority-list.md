@@ -10,5 +10,5 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 - [ ] Full magnet support
 - [ ] Localization support
 - [ ] Use NAT to open ports for the user automatically
-- [ ] Implementing an IPC and RPC interface(the Listener is implemented)
+- [x] Implementing an IPC and RPC interface(the Listener is implemented)
 - [ ] Hack ListView to make it show Metro-style hover styles on hover
