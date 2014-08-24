@@ -6,6 +6,8 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 - [ ] Bind action to torrent completion
 - [ ] Global speed limits
 - [ ] Maximum simultaneous downloads
+- [ ] RSS support
+- [ ] Full magnet support
 - [ ] Localization support
 - [ ] Use NAT to open ports for the user automatically
 - [ ] Implementing an IPC and RPC interface(the Listener is implemented)
