@@ -8,7 +8,7 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 - [ ] Maximum simultaneous downloads
 - [ ] TreeView in file lists
 - [ ] Full magnet support
-- [ ] RSS support
+- [x] RSS support
 - [ ] Localization support
 - [ ] Use NAT to open ports for the user automatically
 - [x] Implementing an IPC and RPC interface(the Listener is implemented)
