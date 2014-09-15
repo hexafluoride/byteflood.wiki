@@ -12,4 +12,4 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 - [ ] Localization support
 - [ ] Use NAT to open ports for the user automatically
 - [x] Implementing an IPC and RPC interface(the Listener is implemented)
-- [ ] Hack ListView to make it show Metro-style hover styles on hover
+- [x] Hack ListView to make it show Metro-style hover styles on hover
