@@ -4,8 +4,8 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 
 - [x] Minimize to tray
 - [x] Bind action to torrent completion
-- [ ] Global speed limits
-- [ ] Maximum simultaneous downloads
+- [x] Global speed limits
+- [x] Maximum simultaneous downloads
 - [x] TreeView in file lists
 - [x] Full magnet support
 - [x] RSS support
