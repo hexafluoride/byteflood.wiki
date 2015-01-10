@@ -9,7 +9,7 @@ This list doesn't mean that you shouldn't implement features that are not on thi
 - [x] TreeView in file lists
 - [x] Full magnet support
 - [x] RSS support
-- [ ] Localization support
+- [x] Localization support
 - [x] Use NAT to open ports for the user automatically
 - [x] Implementing an IPC and RPC interface(the Listener is implemented)
 - [x] Hack ListView to make it show Metro-style hover styles on hover
